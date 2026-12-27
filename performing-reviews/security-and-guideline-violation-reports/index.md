@@ -30,7 +30,7 @@ In general, the review of a sockpuppet complaint will be to read the suspected p
 
 ### Review Compensation
 
-Rewarded users for leaving reviews is not permitted. Period. Developers cannot pay, offer discounts, or otherwise 'give back' to users who leave reviews. Any time a developer does this, all reviews from the time the offer was made until it was removed will be archived in the WordPress forums. They will not be restored as there is no way for us to be sure that they were innocent or not. The legal term for this is "Fruit from the poisoned tree". By offering compensation, the developer has put all reviews made in that time period in jeopardy.
+Rewarding users for leaving reviews is not permitted. Period. Developers cannot pay, offer discounts, or otherwise 'give back' to users who leave reviews. Any time a developer does this, all reviews from the time the offer was made until it was removed will be archived in the WordPress forums. They will not be restored as there is no way for us to be sure that they were innocent or not. The legal term for this is "Fruit from the poisoned tree". By offering compensation, the developer has put all reviews made in that time period in jeopardy.
 
 ## Reply to the Reporter
 

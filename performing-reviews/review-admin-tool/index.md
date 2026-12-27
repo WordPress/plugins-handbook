@@ -11,7 +11,7 @@ All new plugins have a status of 'draft'. This means they have not yet been revi
 
 ![Pending Initial Review](https://i3.wp.com/make.wordpress.org/plugins/files/2016/11/Screen-Shot-2017-04-13-at-8.51.28-AM.png)
 
-Click on the post to edit it. You should chose to open in a new window.
+Click on the post to edit it. You should choose to open in a new window.
 
 ![Edit plugin](https://i3.wp.com/make.wordpress.org/plugins/files/2016/11/Screen-Shot-2017-04-13-at-9.01.35-AM.png)
 
@@ -61,7 +61,7 @@ Most plugins will not be rejected. If a plugin must be rejected, leave an intern
 
 Very rarely will those cases occur. Once the plugin is rejected, use the **Contact plugin author** button to email them and explain why it was rejected.
 
-Once a plugin has had its initial review, it moves into 'pending. To view all pending plugins, go to **My Plugins** and click on **Pending**:
+Once a plugin has had its initial review, it moves into 'pending'. To view all pending plugins, go to **My Plugins** and click on **Pending**:
 
 ![Pending plugins](https://i3.wp.com/make.wordpress.org/plugins/files/2016/11/pending-plugins.png)
 
